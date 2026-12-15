@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Arman Asheri 👋
 
-<!--
-**ArmanAsheri/armanasheri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Networking & Software Student
 
-Here are some ideas to get you started:
+I'm a high school student interested in software development, programming, and computer technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently learning Python and SQL while building practical projects to improve my programming skills.
+
+### 🚀 Currently Working On
+- Developing a terminal-based examination system using Python and SQLite.
+- Improving my programming and problem-solving skills.
+- Learning more about software development and databases.
+
+### 🛠️ Technologies & Tools
+- **Languages:** Python, SQL
+- **Database:** SQLite
+- **Tools:** Visual Studio Code, Git, GitHub
+
+### 🎯 Currently Learning
+- Python programming
+- SQL and database management
+- Software development fundamentals
+- Web development
+
+### 📫 Connect With Me
+- GitHub: [@armanasheri](https://github.com/armanasheri)
+
+---
+*Always learning, building, and improving.*
