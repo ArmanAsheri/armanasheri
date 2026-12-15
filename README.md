@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./photo_32237135740_x.jfif" width="100%" alt="Arman Asheri GitHub Banner">
-</p>
+
 
 # Hi, I'm Arman Asheri 👋
 
