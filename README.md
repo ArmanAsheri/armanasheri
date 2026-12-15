@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.png" width="100%" alt="Arman Asheri GitHub Banner">
+</p>
+
 # Hi, I'm Arman Asheri 👋
 
 ### Computer Networking & Software Student
