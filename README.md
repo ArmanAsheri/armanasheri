@@ -1,7 +1,6 @@
 <p align="center">
   <img src="./Arman Asheri Cyber Developer Banner.png" width="100%" alt="Arman Asheri Banner">
 </p>
-
 # Hi, I'm Arman Asheri 👋
 
 ### Computer Networking & Software Student
