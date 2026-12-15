@@ -24,7 +24,7 @@ I'm currently learning Python and SQL while building practical projects to impro
 
 ### 📫 Connect With Me
 - GitHub: [@armanasheri](https://github.com/armanasheri)
-- Linkedin: [@armanasheri](www.linkedin.com/in/armanasheri)
+- Linkedin: www.linkedin.com/in/armanasheri
 
 ---
 *Always learning, building, and improving.*
